@@ -6,153 +6,90 @@
 <title>عينة فكرة — صفحة منيو وطلب للمقاهي</title>
 <meta name="description" content="عينة فكرة لصفحة منيو وطلب عبر واتساب للمقاهي والمطاعم.">
 <style>
-:root{--deep:#04101c;--navy:#06121f;--petrol:#0a2e3d;--teal:#14606e;--ice:#cfe9f4;--ice2:#8fc6dc;--steel:#5ea8c4;--pearl:#eef4f8;--ink:#12202e;--muted:#5d7182;--line:#bfd2df;--ease:cubic-bezier(.22,1,.36,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font:16px/1.65 "Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(900px 480px at 85% -80px,rgba(94,168,196,.20),transparent 60%),linear-gradient(180deg,var(--pearl),#e6eff5)}
+:root{
+  --font:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+  --line:rgba(0,163,224,.45); --muted:#A9CDEB;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{background:#041E42;scroll-behavior:smooth}
+body{
+  margin:0;color:#D6E9FA;font:400 16px/1.65 var(--font);
+  background:linear-gradient(160deg,#041E42 0%,#002F6C 55%,#004B93 100%) fixed;
+}
+button,input{font-family:var(--font);font-size:16px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
-.hero{position:relative;overflow:hidden;color:#eaf4f9;padding:56px 0 48px;background:radial-gradient(760px 420px at 12% 0%,rgba(94,200,220,.22),transparent 58%),linear-gradient(150deg,var(--deep),#082136 48%,var(--petrol))}
-.hero::before{content:"";position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(168,214,232,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(168,214,232,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(720px 420px at 30% 20%,#000 30%,transparent 78%);mask-image:radial-gradient(720px 420px at 30% 20%,#000 30%,transparent 78%)}
-.hero .inner{position:relative;max-width:1120px;margin:0 auto;padding:0 20px}
-.eyebrow{font-size:13px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--ice2);margin:0 0 8px}
-h1{font-size:clamp(28px,4.4vw,44px);line-height:1.35;margin:0 0 10px;color:#fff}
-.hero p{color:#d7e8f1;max-width:760px;margin:0 0 20px}
-.badge{display:inline-block;font-size:13px;font-weight:700;color:#205a74;background:#dcecf4;border:1px solid #9cc4d8;border-radius:999px;padding:4px 12px;margin:0 0 14px}
-.btn{display:inline-block;background:linear-gradient(135deg,#cdeef9,#7fbcd4 55%,#4f97b5);color:#051623;font-weight:800;text-decoration:none;border-radius:12px;padding:13px 20px;box-shadow:0 12px 30px rgba(94,168,196,.35);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(94,168,196,.42)}
-.btn.ghost{background:rgba(207,233,244,.06);color:#eaf4f9;border:1px solid rgba(168,214,232,.55);box-shadow:none}
+.hero{padding:56px 0 48px}
+.hero .inner{max-width:1120px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:14px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#7FD4FF;margin:0 0 8px}
+.badge{
+  display:inline-block;font-size:14px;font-weight:700;color:#D6E9FA;
+  background:rgba(0,47,108,.75);border:1px solid rgba(0,163,224,.55);
+  border-radius:4px;padding:4px 12px;margin:0 0 14px;
+}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.15;color:#fff;margin:0 0 12px}
+h2{font-size:clamp(26px,4vw,38px);line-height:1.25;color:#fff;margin:0 0 8px}
+h3{font-size:20px;line-height:1.35;color:#fff;margin:0 0 6px}
+p{font-size:16px;line-height:1.65;color:#D6E9FA}
+.hero p{max-width:760px;margin:0 0 20px}
 .doors{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:12px 20px;border-radius:4px;background:#0072CE;color:#fff;
+  border:1px solid #00A3E0;font-weight:800;text-decoration:none;
+  transition:transform .35s var(--ease),background-color .35s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#D6E9FA;border:1px solid rgba(127,212,255,.6)}
 section{padding:36px 0}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
-.search{flex:1 1 260px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff;box-shadow:0 8px 24px rgba(6,24,40,.08)}
-.search:focus{outline:2px solid var(--ice2);outline-offset:2px}
-.chip{border:1px solid var(--line);background:#fff;color:#205a74;font:inherit;font-weight:700;border-radius:999px;padding:9px 16px;cursor:pointer;transition:transform .3s var(--ease),background .3s var(--ease),color .3s var(--ease)}
-.chip:hover{transform:translateY(-2px)}
-.chip.active{background:linear-gradient(135deg,#0c2438,var(--teal));color:#fff;border-color:transparent}
+.search{
+  flex:1 1 260px;padding:13px 16px;border-radius:4px;
+  background:rgba(4,30,66,.75);color:#fff;border:1px solid rgba(0,163,224,.5);
+}
+.search::placeholder{color:var(--muted)}
+.search:focus{outline:2px solid #7FD4FF;outline-offset:2px}
+.chip{
+  min-height:44px;padding:9px 16px;border-radius:4px;cursor:pointer;font-weight:700;
+  background:rgba(0,47,108,.75);color:#D6E9FA;border:1px solid rgba(0,163,224,.55);
+  transition:transform .35s var(--ease),background-color .35s;
+}
+.chip:hover{transform:translateY(-1px)}
+.chip.active{background:#0072CE;color:#fff}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:760px){.grid{grid-template-columns:1fr 1fr 1fr}}
-.card{background:linear-gradient(165deg,#fff,#f2f8fb);border:1px solid #c8dae6;border-radius:18px;padding:20px;box-shadow:0 8px 24px rgba(6,24,40,.10);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease)}
-.card:hover{transform:translateY(-4px);border-color:#9cc4d8;box-shadow:0 18px 45px rgba(6,24,40,.14)}
-.card h3{margin:0 0 6px;font-size:18px;color:#0a2236}
-.card p{margin:0 0 14px;color:var(--muted);font-size:14.5px}
-.card .btn{padding:10px 16px;font-size:14.5px}
-.tag{display:inline-block;font-size:12.5px;font-weight:800;color:#205a74;background:#e6f0f6;border-radius:999px;padding:2px 10px;margin:0 0 10px}
-.empty{display:none;color:var(--muted);padding:18px 0}
-.contact{margin-top:8px;background:linear-gradient(120deg,#071a2b,var(--petrol) 60%,#0d3a44);border:1px solid rgba(168,214,232,.35);border-radius:20px;padding:26px;color:#eaf4f9;box-shadow:0 18px 45px rgba(6,24,40,.18)}
-.contact h2{margin:0 0 8px;color:#fff}
-.contact p{color:#bcd6e4;margin:0 0 18px}
-footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.reveal.in{opacity:1;transform:none}
-@media(max-width:640px){.btn{width:100%;text-align:center}.doors .btn{flex:1 1 100%}.hero{padding:44px 0 40px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
-
-  /* ===== UNIFIED SYSTEM: one scale + one palette, every section, both pages ===== */
-  :root{
-    --deep:#04101c; --navy:#06121f; --petrol:#0a2e3d; --teal:#14606e;
-    --steel:#3d7d9c; --link:#1f6a8a; --ice:#cfe9f4; --ice2:#8fc6dc;
-    --pearl:#eef4f8; --mist:#ddeaf2; --card:#ffffff; --card2:#f2f8fb;
-    --heading:#0a2236; --ink:#12202e; --body:#243746; --muted:#5d7182;
-    --line:#bfd2df; --on-dark:#eaf4f9; --on-dark2:#c9dbe8;
-    --cream:var(--pearl); --sand:var(--mist); --sand2:var(--mist);
-    --navy2:var(--petrol); --charcoal:var(--ink);
-    --gold:var(--steel); --gold2:var(--ice2);
-    --panel:var(--card); --white:var(--card);
-    --ok:var(--teal); --warn:var(--muted); --bad:var(--muted);
-    --fs-eyebrow:12px; --fs-small:14px; --fs-body:16px; --fs-h3:18px;
-    --fs-h2:clamp(22px,3vw,30px); --fs-h1:clamp(28px,4.4vw,42px); --fs-num:24px;
-    --radius:18px; --radius-btn:12px;
-    --shadow:0 18px 45px rgba(6,24,40,.14); --shadow-sm:0 8px 24px rgba(6,24,40,.10);
-    --ease:cubic-bezier(.22,1,.36,1); --font:"Segoe UI",Tahoma,Arial,sans-serif;
-  }
-  body{font:400 var(--fs-body)/1.7 var(--font);color:var(--body);
-    background:radial-gradient(900px 480px at 85% -80px,rgba(94,168,196,.18),transparent 60%),
-    linear-gradient(180deg,var(--pearl),#e6eff5 55%,var(--pearl))}
-  button,input,select,textarea{font-family:var(--font)}
-  h1{font-size:var(--fs-h1);line-height:1.35;color:#fff}
-  h2{font-size:var(--fs-h2);line-height:1.4;color:var(--heading)}
-  h3{font-size:var(--fs-h3);line-height:1.45;color:var(--heading)}
-  p,li{font-size:var(--fs-body);color:var(--body)}
-  .small,.hint,.note,.warnbox,footer,footer p,.proof .lbl,.proof .flag,table,.audit,.path,.certs li,.empty{font-size:var(--fs-small)}
-  .muted,.small,footer,footer p,.empty{color:var(--muted)}
-  .eyebrow,.concept-badge,.badge,.tag{font-size:var(--fs-eyebrow)}
-  .eyebrow{color:var(--steel);letter-spacing:1.4px;font-weight:800;text-transform:uppercase}
-  .hero .eyebrow{color:var(--ice2)}
-  a{color:var(--link)}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-  main.wrap{padding-bottom:64px}
-  section{padding:44px 0;border-bottom:1px solid var(--line)}
-  section.proof{padding:0;border-bottom:0}
-  .hero{border-bottom:0}
-  .cafe{background:transparent}
-  header.top{background:linear-gradient(120deg,var(--deep),#0a2438 55%,var(--petrol));color:var(--on-dark)}
-  .brand{font-size:var(--fs-h3);color:#fff}
-  .brand span{color:var(--ice2)}
-  nav{background:rgba(8,30,48,.94);border-top:1px solid rgba(143,198,220,.16)}
-  nav a{font-size:var(--fs-small);color:var(--on-dark2)}
-  nav a:hover{color:#fff}
-  .hero{padding:56px 0 48px;color:var(--on-dark);
-    background:radial-gradient(760px 420px at 12% 0%,rgba(94,200,220,.20),transparent 58%),
-    radial-gradient(620px 380px at 88% 110%,rgba(20,96,110,.45),transparent 60%),
-    linear-gradient(150deg,var(--deep) 0%,#082136 48%,var(--petrol) 100%)}
-  .hero p,.hero .en,.hero .line{font-size:var(--fs-body);color:var(--on-dark2)}
-  .hero .hint{font-size:var(--fs-small);color:var(--ice2)}
-  .btn{font-size:var(--fs-body);font-weight:800;border-radius:var(--radius-btn);padding:12px 20px;
-    background:linear-gradient(135deg,#cdeef9,#7fbcd4 55%,#4f97b5);color:#051623;text-decoration:none}
-  .card .btn{font-size:var(--fs-small);padding:10px 16px}
-  .btn.ghost{background:rgba(207,233,244,.06);color:var(--on-dark);border:1px solid rgba(143,198,220,.55);box-shadow:none}
-  .btn.ghost-light{background:transparent;color:var(--petrol);border:1px solid var(--steel);box-shadow:none}
-  .proof{background:linear-gradient(120deg,#071a2b,var(--petrol) 60%,#0d3a44);border-block:1px solid rgba(143,198,220,.25)}
-  .card,.contact-card,.proof .item{background:linear-gradient(165deg,var(--card),var(--card2));
-    border:1px solid #c8dae6;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm)}
-  .proof .item{background:linear-gradient(160deg,rgba(207,233,244,.12),rgba(207,233,244,.04));border-color:rgba(143,198,220,.28)}
-  .proof .num{font-size:var(--fs-num);color:#fff}
-  .proof .lbl{color:var(--on-dark2)}
-  .card h3,.contact-card h3{font-size:var(--fs-h3)}
-  .card p{font-size:var(--fs-body);color:var(--body)}
-  .concept-badge,.badge,.tag{color:var(--link);background:#dcecf4;border:1px solid #9cc4d8;border-radius:999px;font-weight:700}
-  .note,.warnbox{background:linear-gradient(160deg,#f4fafc,#e6f0f6);border:1px solid #b9d2e0;border-radius:14px;color:var(--body)}
-  th,.audit th{background:linear-gradient(120deg,#0a2438,var(--petrol));color:var(--on-dark);border-color:#31536b;font-size:var(--fs-small)}
-  td,.audit td{background:rgba(255,255,255,.72);color:var(--body);font-size:var(--fs-small)}
-  .certs li,.path .step{background:var(--card);border:1px solid var(--line);color:var(--body)}
-  .path .arrow{color:var(--steel)}
-  .search{font-size:var(--fs-body);border:1px solid var(--line);border-radius:var(--radius-btn);background:var(--card);color:var(--ink)}
-  .chip{font-size:var(--fs-small);border:1px solid var(--line);background:var(--card);color:var(--link)}
-  .chip.active{background:linear-gradient(135deg,#0c2438,var(--teal));color:#fff}
-  .contact-panel,.contact{background:linear-gradient(120deg,#071a2b,var(--petrol) 60%,#0d3a44);
-    border:1px solid rgba(143,198,220,.35);border-radius:20px;padding:24px;color:var(--on-dark);box-shadow:var(--shadow)}
-  .contact-main{margin:0 0 18px}
-  .contact-main h3,.contact h2{color:#fff}
-  .contact-main p,.contact p{color:var(--on-dark2)}
-  .phone{direction:ltr;unicode-bidi:isolate;display:inline-block}
-  @media(max-width:640px){
-    section{padding:34px 0} .hero{padding:44px 0 40px}
-    .wrap,.top-inner,.hero .inner,nav .inner,footer .inner{padding-left:16px;padding-right:16px}
-    .btn{width:100%;text-align:center} .doors .btn{flex:1 1 100%}
-    .contact-panel,.contact{padding:18px}
-    .card,.contact-card,.proof .item{padding:18px}
-  }
-
-
-/* ===== UNIFIED DESIGN SYSTEM ===== */
-:root{
---deep:#04101c;--navy:#06121f;--petrol:#0a2e3d;--teal:#14606e;--ice:#cfe9f4;--ice2:#8fc6dc;--steel:#5ea8c4;--pearl:#eef4f8;--ink:#12202e;--muted:#5d7182;--line:#bfd2df;--panel:#f7fbfd;
+.card{
+  background:rgba(0,75,147,.45);border:1px solid rgba(0,163,224,.4);
+  border-radius:6px;padding:20px;color:#EAF4FF;
+  box-shadow:0 8px 24px rgba(0,10,30,.35);
+  transition:transform .35s var(--ease),border-color .35s;
 }
-html{scroll-behavior:smooth}
-body{font:400 16px/1.65 Segoe UI,Tahoma,Arial,sans-serif;color:var(--ink);background:radial-gradient(900px 480px at 85% -80px,rgba(94,168,196,.20),transparent 60%),linear-gradient(180deg,var(--pearl),#e6eff5);background-attachment:fixed}
-header.top,.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--petrol) 100%);color:var(--ice)}
-header.top .brand,header.top .brand span,.hero h1{color:#fff}
-header.top nav a,.hero .en,.hero .line,.hero .hint{color:var(--ice2)}
-.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 20px;border-radius:12px;background:linear-gradient(135deg,#cdeef9,#7fbcd4 55%,#4f97b5);color:#051623;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(94,168,196,.35);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s linear,background .3s linear}
-.btn:hover,a.btn:hover,button.btn:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(94,168,196,.42)}
-.btn.ghost,.btn.ghost-light{background:rgba(207,233,244,.06);color:var(--ice);border:1px solid rgba(143,198,220,.55);box-shadow:none}
-.card,.contact-card,.proof .item{background:linear-gradient(165deg,#ffffff,#f2f8fb);border:1px solid #c8dae6;border-radius:18px;box-shadow:0 8px 24px rgba(6,24,40,.10)}
-footer{color:var(--muted)}
+.card:hover{transform:translateY(-2px);border-color:rgba(127,212,255,.7)}
+.card p{margin:0 0 14px}
+.tag{
+  display:inline-block;font-size:14px;font-weight:800;color:#D6E9FA;
+  background:rgba(0,47,108,.75);border:1px solid rgba(0,163,224,.55);
+  border-radius:4px;padding:2px 10px;margin:0 0 10px;
+}
+.empty{display:none;color:var(--muted);padding:18px 0}
+.contact{
+  background:rgba(0,75,147,.45);border:1px solid rgba(0,163,224,.4);
+  border-radius:6px;padding:26px;color:#EAF4FF;
+  box-shadow:0 8px 24px rgba(0,10,30,.35);
+}
+.contact p{margin:0 0 18px}
+footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
 .phone{direction:ltr;unicode-bidi:isolate;display:inline-block}
-button{min-height:44px}
-@media(max-width:640px){.btn,a.btn{width:100%;justify-content:center}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-nav a{min-height:44px;display:inline-flex;align-items:center}
-.contact-card a{min-height:44px;display:inline-flex;align-items:center}
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){
+  .btn{width:100%} .doors .btn{flex:1 1 100%}
+  .hero{padding:44px 0 40px} .contact{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none} html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -178,38 +115,9 @@ nav a{min-height:44px;display:inline-flex;align-items:center}
       <button class="chip" data-cat="food" type="button">أكل خفيف</button>
     </div>
     <div class="grid" id="grid">
-      <article class="card" data-cat="coffee" data-name="لاتيه ساخن قهوة حليب"><span class="tag">قهوة</span><h3>لاتيه</h3><p>مثال لصنف قهوة بالحليب، يتعرض بصورة ووصف قصير في النسخة الحقيقية.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
-      <article class="card" data-cat="coffee" data-name="اسبريسو قهوة"><span class="tag">قهوة</span><h3>اسبريسو</h3><p>مثال لصنف أساسي في أي منيو قهوة مختصة.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
-      <article class="card" data-cat="cold" data-name="ايس لاتيه بارد مثلج"><span class="tag">بارد</span><h3>آيس لاتيه</h3><p>مثال لمشروب بارد، مع اختيار الحجم والإضافات في النسخة الحقيقية.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
+      <article class="card" data-cat="coffee" data-name="لاتيه ساخن قهوة حليب"><span class="tag">قهوة</span><h3>لاتيه</h3><p>مثال لصنف قهوة بالحليب، هيتعرض بصورة ووصف قصير في النسخة الحقيقية.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
+      <article class="card" data-cat="coffee" data-name="إسبريسو قهوة"><span class="tag">قهوة</span><h3>إسبريسو</h3><p>مثال لصنف أساسي في أي منيو قهوة مختصة.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
+      <article class="card" data-cat="cold" data-name="آيس لاتيه بارد مثلج"><span class="tag">بارد</span><h3>آيس لاتيه</h3><p>مثال لمشروب بارد، مع اختيار الحجم والإضافات في النسخة الحقيقية.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
       <article class="card" data-cat="cold" data-name="موهيتو ليمون نعناع بارد"><span class="tag">بارد</span><h3>موهيتو ليمون ونعناع</h3><p>مثال لمشروب منعش من قسم البارد.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
       <article class="card" data-cat="food" data-name="كرواسون مخبوزات فطار"><span class="tag">أكل خفيف</span><h3>كرواسون</h3><p>مثال لصنف مخبوزات خفيف جنب القهوة.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
-      <article class="card" data-cat="food" data-name="ساندويتش فطار خفيف"><span class="tag">أكل خفيف</span><h3>ساندويتش فطار</h3><p>مثال لصنف أكل خفيف، بمكونات واضحة في النسخة الحقيقية.</p><a class="btn" href="https://wa.me/201113979873">اطلب واتساب</a></article>
-    </div>
-    <p class="empty" id="empty">مفيش نتيجة مطابقة في العينة دي. جرّب كلمة تانية.</p>
-  </section>
-  <section class="contact" aria-label="تواصل">
-    <h2>عايز صفحة زي دي لمكانك؟</h2>
-    <p>ابعت واتساب وهنبدأ من المنيو الحقيقي بتاعك، من غير أسعار أو وعود على الصفحة دي.</p>
-    <div class="doors">
-      <a class="btn" href="https://wa.me/201113979873">واتساب مباشر</a>
-      <a class="btn ghost" href="tel:+201113979873"><span class="phone" dir="ltr">+20 111 397 9873</span></a>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap" style="padding-bottom:0">© 2026 Amgad Hassan. عينة فكرة توضيحية.</div></footer>
-<script>
-(function(){
-  var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card')),chips=[].slice.call(document.querySelectorAll('.chip')),empty=document.getElementById('empty'),cat='all';
-  function norm(s){return (s||'').toLowerCase().replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').trim();}
-  function apply(){var v=norm(q.value),shown=0;cards.forEach(function(c){var ok=(cat==='all'||c.dataset.cat===cat)&&(!v||norm(c.dataset.name+' '+c.textContent).indexOf(v)>-1);c.style.display=ok?'':'none';if(ok)shown++;});empty.style.display=shown?'none':'block';}
-  q.addEventListener('input',apply);
-  chips.forEach(function(ch){ch.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('active');});ch.classList.add('active');cat=ch.dataset.cat;apply();});});
-  if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var els=document.querySelectorAll('.card,.contact');els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=((i%4)*70)+'ms';});
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-    els.forEach(function(el){io.observe(el);});
-  }
-})();
-</script>
-</body>
-</html>
+      <article class="card" data-cat="food" data-name="ساندويتش فطار خفيف"><span class="tag">أكل خفيف</span><h3>ساندويتش فطار</h3><p>مثال لصنف أكل خفيف، بمكونات
