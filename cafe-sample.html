@@ -442,5 +442,165 @@ footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
   updateWa();
 })();
 </script>
+<style>
+/* ===== Owner-approved blue theme: 524b58a base, CSS/theme only ===== */
+html { background: #04101c !important; }
+body {
+  color: #eaf4f9 !important;
+  background:
+    radial-gradient(900px 480px at 85% -80px, rgba(94,168,196,.24), transparent 60%),
+    radial-gradient(700px 420px at 0% 320px, rgba(20,96,110,.28), transparent 55%),
+    linear-gradient(180deg, #004B93 0%, #061826 55%, #04101c 100%) !important;
+  background-attachment: fixed !important;
+}
+section, header.top, footer, .contact-panel, .contact, .va-panel,
+.tools, .split, .en-block, .en-grid, .why, .wrap.narrow,
+#realestate, #why, #contact, .cafe, [aria-label="المنيو التجريبي"] {
+  background: #061826 !important;
+  color: #eaf4f9 !important;
+}
+.hero, .proof, .contact-panel, .contact, .va-card, .va-panel {
+  background: linear-gradient(120deg, #071a2b, #0a2e3d 60%, #0d3a44) !important;
+}
+.hero, .proof, .contact-panel, .contact, .va-card, .va-panel,
+.card, .contact-card, .proof .item, .certs li, .path .step,
+.search, .chip, .va-card, .va-text, .va-input, .note, .warnbox,
+.badge, .concept-badge, .tag, .empty, .tools, .split, .en-block, .en-grid,
+.why, .wrap.narrow, .va-close, .va-trigger, .va-actions, .va-head,
+.va-status, .va-label, .va-note, footer, header.top, section {
+  color: #eaf4f9 !important;
+}
+.card, .contact-card, .proof .item {
+  background: linear-gradient(165deg, #0b2b3d, #061826) !important;
+  border: 1px solid #2b4a5f !important;
+  color: #eaf4f9 !important;
+}
+.proof .item {
+  background: linear-gradient(160deg, #0b2b3d, #071a2b) !important;
+  border-color: rgba(143,198,220,.35) !important;
+  color: #eaf4f9 !important;
+}
+.certs li, .path .step, .search, .chip, .va-close, .va-trigger,
+.va-actions, .va-head, .va-status, .va-label, .va-note,
+.note, .warnbox, .badge, .concept-badge, .tag, .empty,
+.tools, .split, .en-block, .en-grid, .why, .wrap.narrow {
+  background: #071a2b !important;
+  color: #eaf4f9 !important;
+  border-color: #2b4a5f !important;
+}
+.search, .chip, .va-input, .va-text, .note, .warnbox, .badge,
+.concept-badge, .tag, .empty, .va-close {
+  background: #0b2233 !important;
+  color: #eaf4f9 !important;
+  border-color: #3d5a70 !important;
+}
+.chip, .search, .va-input, .va-text { border: 1px solid #3d5a70 !important; }
+.chip.active { background: linear-gradient(135deg, #0c2438, #14606e) !important; color: #ffffff !important; border-color: transparent !important; }
+.va-trigger { background: linear-gradient(135deg, #0c2438, #14606e) !important; color: #eaf4f9 !important; border-color: #2b4a5f !important; }
+.va-close { background: #0b2233 !important; color: #cfe9f4 !important; border: 1px solid #3d5a70 !important; }
+.va-text, .va-input { background: #0b2233 !important; color: #ffffff !important; border-color: #3d5a70 !important; }
+.va-panel { background: #04101c !important; }
+.va-card { background: #071a2b !important; color: #eaf4f9 !important; border-color: #2b405a !important; }
+.va-head, .va-actions, .va-status, .va-label, .va-note { background: #071a2b !important; color: #eaf4f9 !important; }
+.va-status, .va-label, .va-note, .va-head h2 { color: #cfe9f4 !important; }
+.va-note { color: #8fb0c2 !important; }
+.va-trigger, .va-close, .va-actions .btn, #vaWa, .btn, a.btn, button.btn {
+  color: #051623 !important;
+}
+.va-close { color: #cfe9f4 !important; }
+.card h3, .card p, .card li, .card a:not(.btn),
+.contact-card h3, .contact-card p, .contact-card a,
+.certs li, .path .step, .search, .chip, .va-text, .va-input,
+.note, .warnbox, .badge, .concept-badge, .tag, .empty,
+.tools, .split, .en-block, .en-grid, .why, .wrap.narrow,
+.contact-panel, .contact, .va-panel, .va-close, .va-trigger,
+.va-actions, .va-head, .va-status, .va-label, .va-note,
+footer, header.top, section, #why p, #why .small, #why .muted, #why .eyebrow,
+.cafe p, .cafe h2, .cafe .narrow, .cafe .eyebrow, .cafe .concept-badge,
+.contact-panel p, .contact-panel h3, .contact-card p, .contact-card h3 {
+  color: #eaf4f9 !important;
+}
+.card a:not(.btn), .contact-card a, .certs li, .path .step, .search, .chip, .va-text, .va-input {
+  color: #cfe9f4 !important;
+}
+.card a:not(.btn):hover, .contact-card a:hover { color: #ffffff !important; }
+.card .btn, .contact-card .btn, .btn, a.btn, button.btn, .va-trigger, #vaWa {
+  color: #051623 !important;
+}
+.btn.ghost, .btn.ghost-light, .va-close { color: #cfe9f4 !important; }
+.btn.ghost, .btn.ghost-light { background: rgba(207,233,244,.06) !important; border-color: rgba(168,214,232,.55) !important; }
+.va-close { background: #0b2233 !important; }
+.card .btn, .contact-card .btn, .va-trigger, #vaWa, .btn, a.btn, button.btn {
+  background: linear-gradient(135deg, #cdeef9, #7fbcd4 55%, #4f97b5) !important;
+}
+.va-trigger, #vaWa { background: linear-gradient(135deg, #0c2438, #14606e) !important; }
+.va-close { background: #0b2233 !important; }
+.va-text, .va-input, .search, .chip, .note, .warnbox, .badge,
+.concept-badge, .tag, .empty, .certs li, .path .step,
+.tools, .split, .en-block, .en-grid, .why, .wrap.narrow,
+.card, .contact-card, .proof .item, .va-card, .va-panel {
+  border-color: #2b4a5f !important;
+}
+.note, .warnbox, .badge, .concept-badge, .tag, .empty {
+  background: #0b2233 !important;
+  color: #eaf4f9 !important;
+}
+.badge, .concept-badge, .tag { color: #cfe9f4 !important; }
+.va-close, .va-trigger, .va-actions .btn, #vaWa, .btn, a.btn, button.btn {
+  border-color: #2b4a5f !important;
+}
+.table, .audit, table { background: #061826 !important; color: #eaf4f9 !important; }
+th, .audit th {
+  background: linear-gradient(120deg, #0a2438, #14606e) !important;
+  color: #ffffff !important;
+  border-color: #31536b !important;
+}
+td, .audit td {
+  background: #0b2233 !important;
+  color: #eaf4f9 !important;
+  border-color: #2b4a5f !important;
+}
+.search:focus, .va-input:focus, .chip:focus, .va-close:focus {
+  outline: 2px solid #8fc6dc !important;
+  outline-offset: 1px;
+}
+.search::placeholder, .va-input::placeholder, input::placeholder, textarea::placeholder {
+  color: #8faec2 !important;
+  opacity: 1 !important;
+}
+input:not([type=checkbox]):not([type=radio]), textarea, select {
+  background: #071a2b !important;
+  color: #eaf4f9 !important;
+  border-color: #3d5a70 !important;
+}
+input:not([type=checkbox]):not([type=radio]):focus, textarea:focus, select:focus {
+  outline: 2px solid #8fc6dc !important;
+  outline-offset: 1px;
+}
+footer, footer p, footer a, header.top, header.top a, .hero, .hero p, .hero .en, .hero .line, .hero .hint,
+.proof, .proof .lbl, .proof .flag, .contact-panel, .contact p, .contact h2, .contact-main p {
+  color: #cfe9f4 !important;
+}
+footer a, .contact-panel a, .contact p a { color: #cfe9f4 !important; }
+footer a:hover, .contact-panel a:hover { color: #ffffff !important; }
+#why, #why .wrap.narrow, #realestate, #cafe, #contact {
+  background: #061826 !important;
+  color: #eaf4f9 !important;
+}
+#why .small, #why .muted, #why .eyebrow, .cafe .narrow, .cafe .eyebrow, .cafe .concept-badge {
+  color: #cfe9f4 !important;
+}
+#why p, .cafe p, .cafe h2, .cafe .narrow { color: #eaf4f9 !important; }
+.contact-panel, .contact { background: linear-gradient(120deg, #071a2b, #0a2e3d 60%, #0d3a44) !important; color: #eaf4f9 !important; }
+.contact-panel h3, .contact h2, .contact-panel p, .contact p { color: #eaf4f9 !important; }
+.contact-card { background: #071a2b !important; color: #eaf4f9 !important; }
+.contact-card h3, .contact-card p, .contact-card a { color: #eaf4f9 !important; }
+.contact-card a:hover { color: #ffffff !important; }
+<style>
+.va-trigger { background: linear-gradient(135deg, #0c2438, #14606e) !important; color: #eaf4f9 !important; border-color: #2b4a5f !important; }
+.va-close { background: #0b2233 !important; color: #cfe9f4 !important; border-color: #3d5a70 !important; }
+.va-actions .btn, #vaWa, .btn, a.btn, button.btn { background: linear-gradient(135deg, #cdeef9, #7fbcd4 55%, #4f97b5) !important; color: #051623 !important; }
+.btn.ghost, .btn.ghost-light { background: rgba(207,233,244,.06) !important; color: #cfe9f4 !important; border-color: rgba(168,214,232,.55) !important; }
+</style>
 </body>
 </html>
