@@ -1,51 +1,29 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-/* Custom styles */
-body {
-  font-family: 'Cairo', sans-serif;
-  -webkit-font-smoothing: antialiased;
+/* FIX: table + badges contrast, dark royal */
+table,.audit{
+  background:rgba(0,47,108,.55) !important;
+  border:1px solid rgba(0,163,224,.45) !important;
+  border-radius:6px !important;color:#EAF4FF !important;
 }
-
-.glass {
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+th,.audit th{
+  background:#041E42 !important;color:#FFFFFF !important;
+  border-color:rgba(0,163,224,.45) !important;
 }
-
-.shine {
-  position: relative;
-  overflow: hidden;
+td,.audit td{
+  background:rgba(0,47,108,.65) !important;color:#EAF4FF !important;
+  border-color:rgba(0,163,224,.35) !important;
 }
-
-.shine::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(110deg, transparent 40%, rgba(255, 255, 255, 0.15) 50%, transparent 60%);
-  transform: translateX(-100%);
-  animation: shine 6s infinite;
+tr:nth-child(even) td{background:rgba(0,75,147,.55) !important}
+td strong,td b{color:#FFFFFF !important}
+td a{color:#7FD4FF !important}
+.badge,.concept-badge,.tag{
+  background:rgba(0,47,108,.75) !important;color:#D6E9FA !important;
+  border:1px solid rgba(0,163,224,.55) !important;border-radius:4px !important;
 }
-
-@keyframes shine {
-  0% {
-    transform: translateX(-100%);
-  }
-  100% {
-    transform: translateX(200%);
-  }
+.certs li{
+  background:rgba(0,47,108,.65) !important;color:#EAF4FF !important;
+  border:1px solid rgba(0,163,224,.45) !important;border-radius:4px !important;
 }
-
-@media print {
-  .no-print {
-    display: none !important;
-  }
-  body {
-    background: white !important;
-  }
-  .shadow-2xl,
-  .shadow-xl,
-  .shadow {
-    box-shadow: none !important;
-  }
+.note,.warnbox{
+  background:rgba(0,75,147,.45) !important;color:#EAF4FF !important;
+  border:1px solid rgba(0,163,224,.45) !important;border-radius:6px !important;
 }
