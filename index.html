@@ -292,6 +292,27 @@
     .card,.contact-card,.proof .item{padding:18px}
   }
 
+
+/* ===== UNIFIED DESIGN SYSTEM ===== */
+:root{
+--deep:#04101c;--navy:#06121f;--petrol:#0a2e3d;--teal:#14606e;--ice:#cfe9f4;--ice2:#8fc6dc;--steel:#5ea8c4;--pearl:#eef4f8;--ink:#12202e;--muted:#5d7182;--line:#bfd2df;--panel:#f7fbfd;
+}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.65 Segoe UI,Tahoma,Arial,sans-serif;color:var(--ink);background:radial-gradient(900px 480px at 85% -80px,rgba(94,168,196,.20),transparent 60%),linear-gradient(180deg,var(--pearl),#e6eff5);background-attachment:fixed}
+header.top,.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--petrol) 100%);color:var(--ice)}
+header.top .brand,header.top .brand span,.hero h1{color:#fff}
+header.top nav a,.hero .en,.hero .line,.hero .hint{color:var(--ice2)}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 20px;border-radius:12px;background:linear-gradient(135deg,#cdeef9,#7fbcd4 55%,#4f97b5);color:#051623;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(94,168,196,.35);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s linear,background .3s linear}
+.btn:hover,a.btn:hover,button.btn:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(94,168,196,.42)}
+.btn.ghost,.btn.ghost-light{background:rgba(207,233,244,.06);color:var(--ice);border:1px solid rgba(143,198,220,.55);box-shadow:none}
+.card,.contact-card,.proof .item{background:linear-gradient(165deg,#ffffff,#f2f8fb);border:1px solid #c8dae6;border-radius:18px;box-shadow:0 8px 24px rgba(6,24,40,.10)}
+footer{color:var(--muted)}
+.phone{direction:ltr;unicode-bidi:isolate;display:inline-block}
+button{min-height:44px}
+@media(max-width:640px){.btn,a.btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+nav a{min-height:44px;display:inline-flex;align-items:center}
+.contact-card a{min-height:44px;display:inline-flex;align-items:center}
 </style>
 </head>
 <body>

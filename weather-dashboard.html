@@ -46,9 +46,46 @@
         .weather-icon {
             filter: drop-shadow(0 4px 15px rgba(0, 0, 0, 0.2));
         }
-    </style>
+    
+/* ===== UNIFIED DESIGN SYSTEM ===== */
+:root{
+--deep:#04101c;--navy:#06121f;--petrol:#0a2e3d;--teal:#14606e;--ice:#cfe9f4;--ice2:#8fc6dc;--steel:#5ea8c4;--pearl:#eef4f8;--ink:#12202e;--muted:#5d7182;--line:#bfd2df;--panel:#f7fbfd;
+}
+*,*::before,*::after{font-family:Segoe UI,Tahoma,Arial,sans-serif!important}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.65 Segoe UI,Tahoma,Arial,sans-serif;color:var(--ink);background:radial-gradient(900px 480px at 85% -80px,rgba(94,168,196,.20),transparent 60%),linear-gradient(180deg,var(--pearl),#e6eff5);background-attachment:fixed}
+header.top,.hero,header.unified-header{background:linear-gradient(180deg,var(--navy) 0%,var(--petrol) 100%);color:var(--ice)}
+header.top .brand,header.top .brand span,.hero h1,header.unified-header h1{color:#fff}
+header.top nav a,header.unified-header nav a,.hero .en,.hero .line,.hero .hint{color:var(--ice2)}
+.unified-nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:14px 20px}
+.unified-nav a{color:var(--ice);text-decoration:none;font-weight:700}
+.unified-nav a:hover{color:#fff}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 20px;border-radius:12px;background:linear-gradient(135deg,#cdeef9,#7fbcd4 55%,#4f97b5);color:#051623;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(94,168,196,.35);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s linear,background .3s linear}
+.btn:hover,a.btn:hover,button.btn:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(94,168,196,.42)}
+.btn.ghost,.btn.ghost-light{background:rgba(207,233,244,.06);color:var(--ice);border:1px solid rgba(143,198,220,.55);box-shadow:none}
+.card,.contact-card,.proof .item,.weather-card{background:linear-gradient(165deg,#ffffff,#f2f8fb);border:1px solid #c8dae6;border-radius:18px;box-shadow:0 8px 24px rgba(6,24,40,.10)}
+footer,footer.unified-footer{color:var(--muted)}
+.phone{direction:ltr;unicode-bidi:isolate;display:inline-block}
+button{min-height:44px}
+body.bg-gray-900{background-image:radial-gradient(900px 480px at 85% -80px,rgba(94,168,196,.20),transparent 60%),linear-gradient(180deg,var(--pearl),#e6eff5) !important;background-color:var(--pearl) !important;color:var(--ink) !important}
+body.bg-gray-900 .text-white{color:var(--ink)!important}
+body.bg-gray-900 .text-gray-400{color:var(--muted)!important}
+body.bg-gray-900 .text-gray-300{color:var(--ice2)!important}
+body.bg-gray-900 .bg-gray-800{background:var(--panel)!important;border-color:var(--line)!important;color:var(--ink)!important}
+body.bg-gray-900 button{background:linear-gradient(135deg,var(--navy),var(--petrol)) !important;color:#fff!important;border:0;border-radius:12px;padding:12px 20px;font-weight:800;min-height:44px}
+.weather-card{background:linear-gradient(165deg,#ffffff,#f2f8fb)!important;border:1px solid #c8dae6!important;border-radius:18px!important;box-shadow:0 8px 24px rgba(6,24,40,.10)!important;color:var(--ink)!important}
+.gradient-bg{background:linear-gradient(180deg,var(--navy),var(--petrol))!important;color:var(--ice)!important}
+.gradient-bg .text-gray-200,.gradient-bg .text-gray-300{color:var(--ice2)!important}
+h1{color:#0a2236!important;font-size:clamp(28px,4vw,44px)!important}
+.unified-footer{text-align:center;padding:24px 20px 40px}
+@media(max-width:640px){.btn,a.btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{font:400 16px/1.65 Segoe UI,Tahoma,Arial,sans-serif!important}
+.unified-nav a{min-height:44px;display:inline-flex;align-items:center}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+</style>
 </head>
-<body class="bg-gray-900 text-white">
+<body class="bg-gray-900 text-white"><header class=unified-header><nav class=unified-nav><a href=index.html>Real Estate and Cafes</a><a href=cafe-sample.html>Cafe Sample</a></nav></header>
     <div class="min-h-screen py-8 px-4">
         <div class="max-w-6xl mx-auto">
             
@@ -388,5 +425,6 @@
             errorMessage.classList.add('hidden');
         }
     </script>
+<footer class=unified-footer>&copy; 2026 Amgad Hassan. <a href=index.html>Home</a></footer>
 </body>
 </html>
